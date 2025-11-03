@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aditya Shelke | Power BI Developer Portfolio</title>
+  <meta name="description" content="Power BI Developer Portfolio - Aditya Shelke" />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#94a3b8; --accent:#f59e0b;
+      --radius:16px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071024 0%,var(--bg) 100%);color:#e6eef8}
+    .container{max-width:1000px;margin:28px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .avatar{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#eab308);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);padding:10px 14px;border-radius:12px;color:white;text-decoration:none;font-weight:700}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:24px;align-items:center;margin-bottom:28px}
+    .card{background:var(--card);padding:22px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(3,7,18,0.6);}
+    h1{margin:0 0 8px;font-size:28px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .links{display:flex;gap:8px;margin-top:12px}
+    .links a{color:var(--muted);text-decoration:none;padding:8px;border-radius:10px;background:rgba(255,255,255,0.04);font-weight:600}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .project{padding:14px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:12px}
+    .project h3{margin:0 0 8px;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+    .sidebar .card{display:flex;flex-direction:column;gap:12px}
+    .skill{display:flex;justify-content:space-between;align-items:center}
+    .skill .bar{height:8px;background:rgba(255,255,255,0.06);border-radius:999px;overflow:hidden;width:100%;margin-left:8px}
+    .skill .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),#fcd34d)}
+    footer{margin-top:32px;color:var(--muted);text-align:center}
+    @media (max-width:880px){.hero{grid-template-columns:1fr}nav{display:none}.mobile-nav{display:flex}}
+    @media (min-width:881px){.mobile-nav{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">AS</div>
+        <div>
+          <div style="font-weight:800">Aditya Shelke</div>
+          <div style="font-size:12px;color:var(--muted)">Power BI Developer · Data Analyst</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="#contact">Hire Me</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Hi — I'm Aditya, a Power BI Developer passionate about transforming data into insights.</h1>
+        <p class="lead">I specialize in creating interactive dashboards and visual reports using Power BI, Excel, SQL, and DAX to help businesses make data-driven decisions.</p>
+        <div class="links">
+          <a href="#projects">View Projects</a>
+          <a href="mailto:your.email@example.com">Email Me</a>
+          <a href="#contact">Download Resume</a>
+        </div>
+      </div>
+      <aside class="sidebar">
+        <div class="card">
+          <div style="font-weight:800">Skills</div>
+          <div class="skill"><div>Power BI</div><div style="width:50%" class="bar"><div class="fill" style="width:95%"></div></div></div>
+          <div class="skill"><div>SQL</div><div style="width:50%" class="bar"><div class="fill" style="width:85%"></div></div></div>
+          <div class="skill"><div>Excel</div><div style="width:50%" class="bar"><div class="fill" style="width:80%"></div></div></div>
+          <div class="skill"><div>DAX</div><div style="width:50%" class="bar"><div class="fill" style="width:90%"></div></div></div>
+          <div class="skill"><div>Data Visualization</div><div style="width:50%" class="bar"><div class="fill" style="width:88%"></div></div></div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Power BI Projects</h2>
+      <div class="projects">
+        <article class="project card">
+          <h3>Sales Performance Dashboard</h3>
+          <p>Analyzed regional and product-level sales trends with interactive visuals and KPIs.</p>
+        </article>
+        <article class="project card">
+          <h3>HR Analytics Report</h3>
+          <p>Developed an HR dashboard tracking employee attrition, hiring trends, and performance KPIs.</p>
+        </article>
+        <article class="project card">
+          <h3>Financial Overview</h3>
+          <p>Created a financial analysis dashboard integrating Power BI with Excel and SQL data sources.</p>
+        </article>
+        <article class="project card">
+          <h3>Customer Insights</h3>
+          <p>Built a customer retention and segmentation report using DAX measures and visuals.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <div class="card">
+        <h2>Contact</h2>
+        <p class="lead">Interested in collaborating or hiring me for your next data project?</p>
+        <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+          <input type="text" name="name" placeholder="Your Name" style="padding:10px;border-radius:8px;border:0;width:100%;margin-bottom:8px;background:rgba(255,255,255,0.02);color:inherit" required>
+          <input type="email" name="email" placeholder="Email" style="padding:10px;border-radius:8px;border:0;width:100%;margin-bottom:8px;background:rgba(255,255,255,0.02);color:inherit" required>
+          <textarea name="message" placeholder="Message" rows="4" style="width:100%;padding:10px;border-radius:8px;border:0;background:rgba(255,255,255,0.02);color:inherit"></textarea>
+          <button type="submit" style="margin-top:10px;padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:700">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Aditya Shelke — Power BI Developer Portfolio
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
